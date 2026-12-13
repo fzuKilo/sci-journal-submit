@@ -1,0 +1,4 @@
+interface:
+  display_name: "SCI 期刊在线投稿助手"
+  short_description: "核对投稿材料、填写期刊网页表单、续填草稿并复核系统生成的审稿文件"
+  default_prompt: "用 $sci-journal-submit 检查这次投稿的最新版材料，在指定期刊找到对应草稿并续填，核对作者、附件和系统 PDF，先停在最终批准之前。"
